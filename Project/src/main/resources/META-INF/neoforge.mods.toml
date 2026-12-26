@@ -1,0 +1,39 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Not specified"
+
+[[mods]]
+modId="socialcore"
+version="1.0.0"
+displayName="SocialCore"
+displayURL="https://modrinth.com"
+logoFile="logo.png"
+credits="o-o"
+authors="AROTIK"
+
+# Start of user code block mod configuration
+# End of user code block mod configuration
+
+
+# Start of user code block custom mixins
+# End of user code block custom mixins
+
+[[dependencies.socialcore]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.265,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.socialcore]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="AFTER"
+    side="BOTH"
+
+
+
+
+# Start of user code block dependencies configuration
+# End of user code block dependencies configuration

@@ -1,0 +1,101 @@
+{
+  "mod_elements": [
+    {
+      "name": "SocialCoreConfig",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "social_core_config",
+      "metadata": {
+        "files": [
+          "src/main/java/net/arotik/socialcore/SocialCoreConfig.java"
+        ]
+      }
+    },
+    {
+      "name": "TelegramConfig",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "telegram_config",
+      "metadata": {
+        "files": [
+          "src/main/java/net/arotik/socialcore/TelegramConfig.java"
+        ]
+      }
+    },
+    {
+      "name": "InlineButton",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "inline_button",
+      "metadata": {
+        "files": [
+          "src/main/java/net/arotik/socialcore/InlineButton.java"
+        ]
+      }
+    },
+    {
+      "name": "TelegramEvents",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "telegram_events",
+      "metadata": {
+        "files": [
+          "src/main/java/net/arotik/socialcore/TelegramEvents.java"
+        ]
+      }
+    },
+    {
+      "name": "TelegramBot",
+      "type": "code",
+      "compiles": true,
+      "locked_code": true,
+      "registry_name": "telegram_bot",
+      "metadata": {
+        "files": [
+          "src/main/java/net/arotik/socialcore/TelegramBot.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {}
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/arotik/socialcore/SocialcoreMod.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/resources/pack.mcmeta"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "socialcore",
+    "modName": "SocialCore",
+    "version": "1.0.0",
+    "author": "AROTIK",
+    "websiteURL": "https://modrinth.com",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "modPicture": "socialcore",
+    "modIcon": "socialcore",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "credits": "o-o",
+    "modElementsPackage": "net.arotik.socialcore"
+  },
+  "mcreatorVersion": 202600348716
+}
